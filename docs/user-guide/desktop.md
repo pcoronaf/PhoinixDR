@@ -230,8 +230,8 @@ PhoinixDR that writes to a device (see
 Everything it writes is lost for good; read the warnings on each page.
 
 <figure>
-  <img src="images/11-erase-targets.png" alt="Erase a disk: the list of disks with the ones that cannot be erased greyed out, and the mounted volumes whose free space can be wiped" width="960">
-  <figcaption>Erase a disk: every disk with its model, serial number and size, the ones that cannot be erased saying why; below, the volumes in use whose free space can be wiped through the filesystem.</figcaption>
+  <img src="images/11-erase-targets.png" alt="Erase a file, folder or disk: the list of disks with the ones that cannot be erased greyed out, and the mounted volumes whose free space can be wiped" width="960">
+  <figcaption>Erase a file, folder or disk: every disk with its model, serial number and size, the ones that cannot be erased saying why; below, the volumes in use whose free space can be wiped through the filesystem.</figcaption>
 </figure>
 
 1. **Choose the disk.** The system disk, the disk the executable runs

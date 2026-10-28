@@ -53,7 +53,7 @@ export function EraseTargets({
   return (
     <div className="panel erase">
       <div className="row-between">
-        <h2>Erase a disk</h2>
+        <h2>Erase a file, folder or disk</h2>
         <div>
           <button className="link" onClick={onRefresh} disabled={loading}>
             Refresh

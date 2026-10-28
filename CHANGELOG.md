@@ -6,6 +6,9 @@ GitHub Releases.
 
 ## Unreleased
 
+- Desktop: the home-page section and the erase page are titled "Erase a
+  file, folder or disk", since the page offers files and folders, volumes
+  in use and disks.
 - Release workflow: the Windows executables are Authenticode-signed when
   the repository holds the secrets of Azure Artifact Signing (Trusted
   Signing) or a `.pfx` certificate, with SHA-256 digests and an RFC 3161

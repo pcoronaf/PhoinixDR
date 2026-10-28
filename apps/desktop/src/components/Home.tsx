@@ -42,11 +42,11 @@ export function Home({ api, info, sessions, onPhysical, onRemovable, onImage, on
       </div>
       {info && !info.device_access && <ElevateNotice api={api} info={info} context="home" />}
       <div className="erase-section">
-        <h2>Erase a disk</h2>
+        <h2>Erase a file, folder or disk</h2>
         <div className="choices">
           <button className="choice erase-choice" onClick={onErase}>
             <strong>Secure erase</strong>
-            <span>Overwrite a whole disk, a partition, or the free space of a volume so that nothing deleted can be recovered, with a verification, an optional recovery scan and a sanitization certificate. Irreversible.</span>
+            <span>Overwrite files and folders, a whole disk, a partition, the free space of a volume, or run an SSD's own sanitize command, so that nothing deleted can be recovered, with a verification, an optional recovery scan and a sanitization certificate. Irreversible.</span>
           </button>
         </div>
       </div>

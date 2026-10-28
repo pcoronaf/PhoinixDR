@@ -252,8 +252,8 @@ en inglés). Todo lo que escribe se pierde para siempre; lea los avisos de
 cada página.
 
 <figure>
-  <img src="../../user-guide/images/11-erase-targets.png" alt="Borrar un disco: la lista de discos con los que no pueden borrarse atenuados, y los volúmenes montados cuyo espacio libre puede borrarse" width="960">
-  <figcaption>Erase a disk (borrar un disco): cada disco con su modelo, número de serie y tamaño, y los que no pueden borrarse indican por qué; debajo, los volúmenes en uso cuyo espacio libre puede borrarse a través del sistema de archivos.</figcaption>
+  <img src="../../user-guide/images/11-erase-targets.png" alt="Borrar un archivo, carpeta o disco: la lista de discos con los que no pueden borrarse atenuados, y los volúmenes montados cuyo espacio libre puede borrarse" width="960">
+  <figcaption>Erase a file, folder or disk (borrar un archivo, carpeta o disco): cada disco con su modelo, número de serie y tamaño, y los que no pueden borrarse indican por qué; debajo, los volúmenes en uso cuyo espacio libre puede borrarse a través del sistema de archivos.</figcaption>
 </figure>
 
 1. **Elija el disco.** Se rechazan el disco del sistema, el disco desde el
