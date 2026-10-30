@@ -4,7 +4,7 @@ All notable changes to PhoinixDR. The project follows the milestones of
 its technical specification; versions are tagged `vX.Y.Z` and published as
 GitHub Releases.
 
-## Unreleased
+## 0.1.9
 
 - Desktop: the home-page section and the erase page are titled "Erase a
   file, folder or disk", since the page offers files and folders, volumes
