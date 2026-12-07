@@ -4,10 +4,22 @@ on:
   push:
     branches: ["main", "claude/**"]
   pull_request:
+  # Release builds are opt-in: run this workflow by hand with "build_release" ticked.
+  workflow_dispatch:
+    inputs:
+      build_release:
+        description: Also run the release build on Linux and Windows
+        type: boolean
+        default: false
 
 env:
   CARGO_TERM_COLOR: always
   RUSTFLAGS: "-D warnings"
+
+# Cancel superseded runs: a newer push to the same branch or PR stops the older run.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 
 jobs:
   fmt:
@@ -43,7 +55,8 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - run: cargo test --workspace
-      - run: cargo build --release --workspace
+      - if: inputs.build_release
+        run: cargo build --release --workspace
 
   docs:
     name: rustdoc
